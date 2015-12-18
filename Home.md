@@ -6,7 +6,7 @@
 * [[Power board]]
 
 ## Modules which are partially done:
-* [[MCU board]] 
+* [[MCU board]], [[MCU board firmware]] 
 
 
 ## Modules which are planed:
