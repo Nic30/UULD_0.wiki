@@ -39,6 +39,16 @@
 * main difference is that you need to create objects like Serial (f.e. from class [[USBSerial]]) or wire (from I2C_t) and pins are not just numbers and are named like PA0
 
 ## usb
-* usb_descr.c file with [USB descriptros](http://www.beyondlogic.org/usbnutshell/usb5.shtml)
+* usb_descr.c - [USB descriptros](http://www.beyondlogic.org/usbnutshell/usb5.shtml)
+* usb_conf.h  
 
 
+## firmware parameters
+```   
+text	   data	    bss	    dec	    hex	filename
+29964	    444	    932	  31340	   7a6c	stm32f10x_usb_flash.elf
+
+date         filename                   size
+2015-12-13   stm32f10x_usb_flash.bin    30408
+
+`````
