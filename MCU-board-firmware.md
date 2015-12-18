@@ -2,7 +2,16 @@
 * FW is designed to run on [[MCU board]] which has [STM32F103C8T6  microcontroller](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031/LN1565/PF164476?sc=internet/mcu/product/164476.jsp#) 
 
 ## What can firmware do:
-* Communicate with you trough USB (Virtual Com Port)
+* Communicate with you trough USB (Virtual Com Port), available comands
+
+> *  help
+
+> * eeprom  - perfom write/read from eeprom connected to I2C
+
+> * ls - list all I2C devices
+
+> * check - check component connected to probes
+
 * Resolve type and parameters of component connected to probes
 * List devices connected on I2C interface
 * Read/write device with 7b address connected by I2C interface
