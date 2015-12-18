@@ -39,8 +39,11 @@
 * main difference is that you need to create objects like Serial (f.e. from class [[USBSerial]]) or wire (from I2C_t) and pins are not just numbers and are named like PA0
 
 ## usb
-* usb_descr.c - [USB descriptros](http://www.beyondlogic.org/usbnutshell/usb5.shtml)
-* usb_conf.h  
+* code for working USB HW, main parts are:
+* [USB descriptros](http://www.beyondlogic.org/usbnutshell/usb5.shtml) in usb_descr.c 
+* USB_Isr and arrays of registed usb intr. callbacks in usb_isr.c
+* Virtual Com Port functions in usb_prop.c
+* USB power management in usb_power.c 
 
 
 ## firmware parameters
