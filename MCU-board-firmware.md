@@ -10,7 +10,7 @@
 ## Application is divided to:
 * component_tester - library for resolving type of component which is connected to probes
 * arduino - Arduino like library for STM32F103
-* system - cmsis, stdperiph, and usb-fs device driver (which is not used yet)
+* system - cmsis, stdperiph, and usb-fs device driver
 * usb - USB configuration and functions
 
 ### component_tester
@@ -30,7 +30,7 @@
 
 * configuration is stored in component_tester/config.h
 
-* uses arduino for controlig ADCs, GPIOs, delays and Serial for output (which is USBSerial)
+* uses arduino for controllig ADCs, GPIOs, delays and Serial for output (which is USBSerial)
 
 ## arduino
 * it is NOT original [Arduino](https://www.arduino.cc/), interface is similar to Arduino, but it allows you to do more with GPIOs
@@ -45,8 +45,23 @@
 * Virtual Com Port functions in usb_prop.c
 * USB power management in usb_power.c 
 
+## How to get FW in HW
+* build
 
-## firmware parameters
+> * standard makefile generated from Eclipse is used (yes there is Eclipse project in repository)
+
+> * Eclipse, [CDT plugin](https://eclipse.org/cdt/) and [GNU ARM Eclipse plugin](http://sourceforge.net/projects/gnuarmeclipse/) are recommended
+
+> * everything is tested on Ubuntu 15.10 x64
+
+> * default toolkit for arm is used and can be installed by `sudo apt-get install gcc-arm-none-eabi`
+
+* firmware flashing
+
+> * I am using Segger J-link-ARM JTAG/SWD debug probe there are a scripts in uuld_mcu_board_fw/Debug (download2mcu.sh and download2mcu.jlink)
+
+
+## Firmware parameters
 ```   
 text	   data	    bss	    dec	    hex	filename
 29964	    444	    932	  31340	   7a6c	stm32f10x_usb_flash.elf
