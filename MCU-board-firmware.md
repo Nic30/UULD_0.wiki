@@ -8,13 +8,13 @@
 * Read/write device with 7b address connected by I2C interface
  
 ## Application is divided to:
-* arduino - Arduino like library for STM32F103
 * component_tester - library for resolving type of component which is connected to probes
+* arduino - Arduino like library for STM32F103
 * system - cmsis, stdperiph, and usb-fs device driver (which is not used yet)
 * usb - USB configuration and functions
 
 ### component_tester
-* based on [AVR-Transistortester](http://www.mikrocontroller.net/articles/AVR-Transistortester), but only names of some functions and some comments left after rewrite and port on STM32.
+* based on [AVR-Transistortester](http://www.mikrocontroller.net/articles/AVR-Transistortester), but nearly nothing from original code left after rewrite and port on STM32.
 
 * can measure:
 
@@ -27,3 +27,18 @@
 > * resistors
 
 > * thyristors, capacitors, inductors are implemented but does not work 
+
+* configuration is stored in component_tester/config.h
+
+* uses arduino for controlig ADCs, GPIOs, delays and Serial for output (which is USBSerial)
+
+## arduino
+* it is NOT original [Arduino](https://www.arduino.cc/), interface is similar to Arduino, but it allows you to do more with GPIOs
+* I know about Maple and others ports of Arduino for STM32, but none of them covered me needs in that time, I have written this.   
+* uses native dedicated HW like I2C.
+* main difference is that you need to create objects like Serial (f.e. from class [[USBSerial]]) or wire (from I2C_t) and pins are not just numbers and are named like PA0
+
+## usb
+* usb_descr.c file with [USB descriptros](http://www.beyondlogic.org/usbnutshell/usb5.shtml)
+
+
