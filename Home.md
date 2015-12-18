@@ -3,11 +3,11 @@
 * And to be honest it is not device, it is platform and it is under construction.
 
 ### Modules which are done:
-* [Power board]
+* [[Power board]]
 
 ## Modules which are partially done:
-* [MCU board] 
+* [[MCU board]] 
 
 
 ## Modules which are planed:
-* [sensor board] 
+* [[sensor board]] 
