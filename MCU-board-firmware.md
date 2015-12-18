@@ -50,7 +50,7 @@
 
 > * standard makefile generated from Eclipse is used (yes there is Eclipse project in repository)
 
-> * Eclipse, [CDT plugin](https://eclipse.org/cdt/) and [GNU ARM Eclipse plugin](http://sourceforge.net/projects/gnuarmeclipse/) are recommended
+> * [Eclipse](https://eclipse.org/), [CDT plugin](https://eclipse.org/cdt/) and [GNU ARM Eclipse plugin](http://sourceforge.net/projects/gnuarmeclipse/) are recommended
 
 > * everything is tested on Ubuntu 15.10 x64
 
