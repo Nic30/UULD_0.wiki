@@ -43,7 +43,8 @@
 * [USB descriptros](http://www.beyondlogic.org/usbnutshell/usb5.shtml) in usb_descr.c 
 * USB_Isr and arrays of registed usb intr. callbacks in usb_isr.c
 * Virtual Com Port functions in usb_prop.c
-* USB power management in usb_power.c 
+* USB power management in usb_power.c
+* Based on ST examples which can be found there in [ST examples](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1743/LN1734/PF258157)
 
 ## How to get FW in HW
 * build
