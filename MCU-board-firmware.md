@@ -14,7 +14,7 @@
 * usb - USB configuration and functions
 
 ### component_tester
-* based on [AVR-Transistortester](http://www.mikrocontroller.net/articles/AVR-Transistortester), but nearly nothing from original code left after rewrite and port on STM32.
+* based on [AVR-Transistortester](http://www.mikrocontroller.net/articles/AVR-Transistortester), but very few have left from original code left after rewrite and port on STM32.
 
 * can measure:
 
