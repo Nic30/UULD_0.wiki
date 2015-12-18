@@ -67,6 +67,6 @@ text	   data	    bss	    dec	    hex	filename
 29964	    444	    932	  31340	   7a6c	stm32f10x_usb_flash.elf
 
 date         filename                   size
-2015-12-13   stm32f10x_usb_flash.bin    30408
+2015-12-18   stm32f10x_usb_flash.bin    30408
 
 `````
