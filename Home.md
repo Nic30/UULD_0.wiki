@@ -2,10 +2,10 @@
 * UULD means Ultimate Universal Laboratory Device
 * And to be honest it is not device, it is platform and it is under construction.
 
-### Modules which are done:
+### Modules which are finished:
 * [[Power board]]
 
-## Modules which are partially done:
+## Modules which are partially finished:
 * [[MCU board]], [[MCU board firmware]] 
 
 
