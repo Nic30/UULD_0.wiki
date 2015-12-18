@@ -2,7 +2,7 @@
 * FW is designed to run on [[MCU board]] which has [STM32F103C8T6  microcontroller](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031/LN1565/PF164476?sc=internet/mcu/product/164476.jsp#) 
 
 ## What can firmware do:
-* Communicate with you trough USB (Virtual Com Port), available comands
+* Communicate trough USB ( Virtual Com Port), availible commands
 
 > *  help
 
@@ -23,7 +23,7 @@
 * usb - USB configuration and functions
 
 ### component_tester
-* based on [AVR-Transistortester](http://www.mikrocontroller.net/articles/AVR-Transistortester), but very few have left from original code left after rewrite and port on STM32.
+* based on [AVR-Transistortester](http://www.mikrocontroller.net/articles/AVR-Transistortester), but after rewrite and port to STM32 only very litle remains from original code.
 
 * can measure:
 
@@ -42,10 +42,10 @@
 * uses arduino for controllig ADCs, GPIOs, delays and Serial for output (which is USBSerial)
 
 ## arduino
-* it is NOT original [Arduino](https://www.arduino.cc/), interface is similar to Arduino, but it allows you to do more with GPIOs
-* I know about Maple and others ports of Arduino for STM32, but none of them covered me needs in that time, I have written this.   
-* uses native dedicated HW like I2C.
-* main difference is that you need to create objects like Serial (f.e. from class [[USBSerial]]) or wire (from I2C_t) and pins are not just numbers and are named like PA0
+* It is NOT original [Arduino](https://www.arduino.cc/), interface is similar to Arduino, but it allows you to do more with GPIOs
+* I know about Maple and others ports of Arduino for STM32, but none of them covered my needs durning developement. That is why I have written this.
+* Uses native dedicated HW like I2C.
+* Main difference is that you need to create objects like Serial (f.e. from class [[USBSerial]]) or wire (from I2C_t) and pins are not just numbers and are named like PA0
 
 ## usb
 * code for working USB HW, main parts are:
